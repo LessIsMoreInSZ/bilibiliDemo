@@ -1,0 +1,1 @@
+"""Qt-independent domain models."""
